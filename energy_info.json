@@ -1,0 +1,19 @@
+{
+    "mae": 41.10438006973087,
+    "r2": 0.9917247963798317,
+    "training_homes": 2400,
+    "features": [
+        "residents",
+        "ac_count",
+        "fan_count",
+        "light_count",
+        "fridge_count",
+        "washing_machine",
+        "ac_hours",
+        "fan_hours",
+        "light_hours",
+        "fridge_hours",
+        "washing_hours"
+    ],
+    "sklearn_version": "1.6.1"
+}
